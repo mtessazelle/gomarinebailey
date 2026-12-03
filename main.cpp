@@ -28,18 +28,38 @@ void power_of_two() {
     (void)is_power;
 }
 
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
 extern "C" int amber_marble();
-extern "C" void golden_hollow();
-extern "C" void cobalt_signal();
-extern "C" void lucid_kite();
+extern "C" void subtle_beacon();
+extern "C" void eager_orbit();
+extern "C" void calm_beacon();
+extern "C" void radiant_meadow();
 
 int main() {
     integer_sqrt();
     factorial_sum();
     digit_count();
     power_of_two();
-    golden_hollow();
-    cobalt_signal();
-    lucid_kite();
+    geometric_sum();
+    is_palindrome();
+    subtle_beacon();
+    eager_orbit();
+    calm_beacon();
+    radiant_meadow();
     return amber_marble();
 }
